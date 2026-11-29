@@ -1,0 +1,28 @@
+.modalItems {
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    justify-content: flex-start; 
+    color: blue;
+    border: 200px;
+    margin: 10px;
+    gap: 10px 30px;
+}
+
+
+.label{
+    padding: 10px;
+    color: red;
+}
+
+input {
+    margin: 10px;
+    min-height: 30px;
+    
+} 
+
+
+.descriptionInput{ 
+}
+
+

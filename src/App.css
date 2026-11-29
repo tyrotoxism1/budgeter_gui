@@ -24,3 +24,7 @@
     border-radius: 12px;
     padding: 25px;
 }
+
+.input {
+    width: 100%;
+}

@@ -8,6 +8,7 @@ export async function apiCall<T>(
   method: HttpMethod,
   data?: object,
 ): Promise<T> {
+    console.log("api payload: "+JSON.stringify(data));
   const response = await fetch(url, {
     method,
     headers: {
@@ -21,5 +22,8 @@ export async function apiCall<T>(
     throw new Error(`HTTP error! status: ${response.status}`);
   }
 
-  return response.json() as T;
+    if (response.status === 204) return undefined as T;
+
+    const text = await response.text();
+    return (text ? JSON.parse(text) : undefined) as T;
 }
